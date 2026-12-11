@@ -1,5 +1,5 @@
 {
- "date": "2026-10-07",
+ "date": "2026-12-11",
  "deals": [
   {
    "countryCode": "TH",
@@ -15,12 +15,20 @@
    "name": "Turkey 50GB 30Days",
    "dataAmount": "50 GB",
    "days": 30,
-   "wholesaleUsd": 42.95
+   "wholesaleUsd": 39.51
   },
   {
    "countryCode": "ES",
    "country": "ES",
    "name": "Spain 50GB 30Days",
+   "dataAmount": "50 GB",
+   "days": 30,
+   "wholesaleUsd": 46.99
+  },
+  {
+   "countryCode": "IT",
+   "country": "IT",
+   "name": "Italy 50GB 30Days",
    "dataAmount": "50 GB",
    "days": 30,
    "wholesaleUsd": 46.99
@@ -42,25 +50,9 @@
    "wholesaleUsd": 46.99
   },
   {
-   "countryCode": "IT",
-   "country": "IT",
-   "name": "Italy 50GB 30Days",
-   "dataAmount": "50 GB",
-   "days": 30,
-   "wholesaleUsd": 46.99
-  },
-  {
    "countryCode": "GB",
    "country": "GB",
    "name": "United Kingdom 50GB 30Days",
-   "dataAmount": "50 GB",
-   "days": 30,
-   "wholesaleUsd": 46.99
-  },
-  {
-   "countryCode": "AU",
-   "country": "AU",
-   "name": "Australia 50GB 30Days",
    "dataAmount": "50 GB",
    "days": 30,
    "wholesaleUsd": 46.99
@@ -74,12 +66,20 @@
    "wholesaleUsd": 46.99
   },
   {
-   "countryCode": "KR",
-   "country": "KR",
-   "name": "South Korea 50GB 30Days",
+   "countryCode": "NL",
+   "country": "NL",
+   "name": "Netherlands 50GB 30Days",
    "dataAmount": "50 GB",
    "days": 30,
-   "wholesaleUsd": 46.99
+   "wholesaleUsd": 57.61
+  },
+  {
+   "countryCode": "SE",
+   "country": "SE",
+   "name": "Sweden 20GB 30Days",
+   "dataAmount": "20 GB",
+   "days": 30,
+   "wholesaleUsd": 24.54
   }
  ]
 }
